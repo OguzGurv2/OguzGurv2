@@ -26,4 +26,5 @@ RetroFolio — Open-source portfolio template: an interactive desktop-OS simulat
 Animation State Validator — In-browser tool for testing Lottie and Rive animation states, with tests running in GitHub Actions. Vite JavaScript
 
 📫 Connect
+
 Portfolio · LinkedIn · oguz.gur.cs@gmail.com
